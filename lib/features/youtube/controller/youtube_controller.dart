@@ -151,6 +151,7 @@ class YoutubeController extends GetxController {
       final coverPath = await _thumbnailService.saveThumbnail(myVideo);
       final coverFile = coverPath != null ? File(coverPath) : null;
 
+      final previousPath = prefs.getString(_downloadedPathKey(videoId));
       final File mp3File;
       try {
         mp3File = await _audioConverter.convertToMp3(
@@ -163,6 +164,7 @@ class YoutubeController extends GetxController {
           year: myVideo.publishDate?.year,
           album:
               myVideo.musicData.isNotEmpty ? myVideo.musicData[0].album : null,
+          replacePath: previousPath,
           isCancelled: () => downloadQueue.isCancelled(videoId),
           onProgress: (percent) {
             notificationManager.showConverting(
@@ -188,12 +190,12 @@ class YoutubeController extends GetxController {
         throw const DownloadCancelledException();
       }
 
-      final previousPath = prefs.getString(_downloadedPathKey(videoId));
       if (previousPath != null && previousPath != mp3File.path) {
         final previousFile = File(previousPath);
         if (await previousFile.exists()) {
           await previousFile.delete();
         }
+        await Utils.androidScanMediaTrigger(previousPath);
       }
       await prefs.setString(_downloadedPathKey(videoId), mp3File.path);
 
