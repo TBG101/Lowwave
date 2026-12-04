@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Play triangle bars -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2.75,7.45 L2.75,5.70 Q2.75,4.87 3.58,4.87 L4.29,4.87 L8.26,7.45 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2.75,8.78 L10.34,8.78 L12.3,10.03 L2.75,10.03 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2.75,11.36 L13.64,11.36 A0.64,0.64 0 0,1 13.64,12.64 L2.75,12.64 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2.75,13.97 L12.3,13.97 L10.34,15.22 L2.75,15.22 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2.75,16.55 L8.26,16.55 L4.29,19.13 L3.58,19.13 Q2.75,19.13 2.75,18.30 Z" />
+    <!-- Sound waves -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.35"
+        android:strokeLineCap="round"
+        android:pathData="M14.82,2.76 C14.25,3.89 13.96,4.9 13.96,6.08 C13.96,8.34 16.3,9.73 16.3,12.0 C16.3,14.27 13.96,15.66 13.96,17.92 C13.96,19.1 14.25,20.11 14.82,21.24" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.35"
+        android:strokeLineCap="round"
+        android:pathData="M16.57,4.72 C16.42,5.19 16.39,5.61 16.39,6.08 C16.39,8.25 18.52,9.64 18.52,12.0 C18.52,14.36 16.39,15.75 16.39,17.92 C16.39,18.39 16.42,18.81 16.57,19.28" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.35"
+        android:strokeLineCap="round"
+        android:pathData="M19.24,6.62 C19.65,8.4 20.75,9.88 20.75,12.0 C20.75,14.12 19.65,15.6 19.24,17.38" />
+</vector>

@@ -16,6 +16,7 @@ Future<AudioPlayerHandler> initAudioService() async {
     config: const AudioServiceConfig(
       androidNotificationChannelId: 'com.tbg101.musicplayer.audio',
       androidNotificationChannelName: 'Lowwave playback',
+      androidNotificationIcon: 'drawable/ic_stat_lowwave',
       androidNotificationOngoing: false,
       androidStopForegroundOnPause: false,
       notificationColor: Colors.purple,
