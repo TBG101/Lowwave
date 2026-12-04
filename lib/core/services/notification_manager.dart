@@ -44,8 +44,8 @@ class NotificationManager {
   /// listener. Safe to call once during startup.
   static Future<void> initialize() async {
     await AwesomeNotifications().initialize(
-      // set the icon to null if you want to use the default app icon
-      'resource://mipmap/ic_launcher',
+      // Monochrome white-on-transparent notification small icon drawable
+      'resource://drawable/ic_stat_lowwave',
       [
         NotificationChannel(
             channelGroupKey: 'download_channel_group',
